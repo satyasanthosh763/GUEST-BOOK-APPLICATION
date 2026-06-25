@@ -1,0 +1,80 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+body{
+    transition: background 1s ease-in-out;
+display:flex;
+justify-content:center;
+align-items:center;
+min-height:100vh;
+}
+.container{
+width:600px;
+background:rgba(255,255,255,0.1);
+backdrop-filter:blur(10px);
+padding:30px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(0,0,0,.4);
+color:white;
+}
+h1{
+text-align:center;
+margin-bottom:10px;
+}
+p{
+text-align:center;
+margin-bottom:20px;
+}
+input,
+textarea{
+width:100%;
+padding:12px;
+margin-top:10px;
+border:none;
+border-radius:10px;
+outline:none;
+font-size:16px;
+}
+textarea{
+height:120px;
+resize:none;
+}
+button{
+width:100%;
+padding:12px;
+margin-top:15px;
+border:none;
+border-radius:10px;
+background:#00C9FF;
+color:white;
+font-size:18px;
+cursor:pointer;
+transition:.3s;
+}
+button:hover{
+background:#0072FF;
+}
+.message-card{
+background:white;
+color:black;
+padding:15px;
+border-radius:10px;
+margin-top:15px;
+}
+.message-card{
+    margin-top:20px;
+    background:white;
+    color:black;
+    padding:15px;
+    border-radius:10px;
+    box-shadow:0 0 10px rgba(0,0,0,.2);
+}
+.message-card h2{
+    margin-bottom:10px;
+}
+.message-card p{
+    text-align:left;
+}

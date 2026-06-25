@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Guestbook Application</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="container">
+  <h1>Guestbook</h1>
+  <p>Leave your message below </p>
+  <form id="guestForm">
+    <input
+      type="text"
+      id="name"
+      placeholder="Enter your Name"
+      required
+    >
+    <textarea
+      id="message"
+      placeholder="Write your Message"
+      required
+    ></textarea>
+    <button type="submit">
+      Submit
+    </button>
+  </form>
+  <div id="messages"></div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
